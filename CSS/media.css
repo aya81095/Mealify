@@ -1,0 +1,244 @@
+/* ! max:1200px */
+@media screen and (max-width: 1200px) {
+  .container {
+    width: 95%;
+  }
+  .hero {
+    height: 90vh;
+  }
+  .hero .container {
+    margin-inline: auto;
+    padding-top: 0;
+    padding-bottom: 30px;
+  }
+  .hero .container .header {
+    width: 50%;
+  }
+  .hero .container .header h1 {
+    width: 70%;
+  }
+  .hero .container .hero-img {
+    width: 42%;
+  }
+  .footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .footer .container .footer1 {
+    width: 48%;
+    order: -1;
+  }
+  .footer .container .footer2 {
+    order: 5;
+    width: 100%;
+    margin-top: 15px;
+  }
+  .footer .container .footer3 {
+    width: 48%;
+    order: 1;
+  }
+  .footer .container .footer1 .social a i {
+    margin-inline: 25px;
+  }
+  .gallery .container .images {
+    height: 72rem;
+  }
+}
+@media screen and (max-width: 1115px) {
+  .gallery .container .images {
+    height: 60rem;
+  }
+  .hero .container .header h1 {
+    width: 80%;
+  }
+  .hero .container .hero-img {
+    width: 40%;
+  }
+}
+@media screen and (max-width: 1000px) {
+  .gallery .container .images {
+    height: 55rem;
+  }
+}
+
+/* ! max:992 */
+@media screen and (max-width: 992px) {
+  .hero {
+    height: auto;
+    padding-block: 200px;
+  }
+  .container {
+    width: 85%;
+    position: relative;
+  }
+  .nav .container ul {
+    display: none;
+  }
+  .nav .container .fa-bars {
+    display: inline-block;
+    font-size: 23px;
+    color: var(--head-color);
+    cursor: pointer;
+  }
+  .dark-mode {
+    position: absolute;
+    right: 45px;
+  }
+  .hero .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+  }
+  .hero .container .hero-img {
+    width: 85%;
+    order: -1;
+    margin-top: 100px;
+  }
+  .hero .container .header {
+    width: 75%;
+    text-align: center;
+  }
+  .hero .container .header h1 {
+    width: 80%;
+    margin-inline: auto;
+  }
+  .hero .container .header .but-group {
+    justify-content: center;
+  }
+  .chefs .container .cards {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .chefs .container .cards .card {
+    width: calc(50% - 1rem);
+    margin-bottom: 30px;
+  }
+  .gallery .container .images .img {
+    width: calc(50% - 0.5rem);
+  }
+  .gallery .container .images {
+    height: 102rem;
+  }
+  .gallery .container .images .img.pizza {
+    order: -1;
+  }
+  .gallery .container .images .img.levitation {
+    order: 2;
+  }
+  .gallery .container .images .img.steak {
+    order: 4;
+  }
+  .gallery .container .images .img.frittata {
+    order: 3;
+  }
+  .gallery .container .images .img.burger {
+    order: 1;
+  }
+  .gallery .container .images .img.chicken {
+    order: 5;
+  }
+  .gallery .container .images .img.kebab {
+    order: 6;
+  }
+}
+@media screen and (max-width: 850px) {
+  .container {
+    width: 95%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .container {
+    width: 75%;
+  }
+  .hero .container .hero-img {
+    width: 90%;
+  }
+  .hero .container .header {
+    width: 90%;
+  }
+  .hero {
+    height: auto;
+    padding-block: 150px;
+  }
+  .chefs .container .cards .card {
+    width: 100%;
+  }
+  .chefs .container .cards .card:hover {
+    transform: scale(1.05);
+  }
+  .gallery .container .images .img {
+    width: 100%;
+  }
+  .gallery .container .images {
+    height: auto;
+  }
+  .contact .container .information .inf {
+    width: 100%;
+  }
+  .contact .container .form form .row {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .contact .container .form form .row input {
+    width: 100%;
+  }
+  .footer .container .footer1 {
+    width: 100%;
+    order: -1;
+  }
+  .footer .container .footer2 {
+    width: 100%;
+    order: 1;
+    margin-block: 10px;
+  }
+  .footer .container .footer3 {
+    width: 100%;
+    order: 2;
+  }
+  .footer .container .footer2 .input input {
+    width: 75%;
+  }
+  .hero .container .header h1 {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 700px) {
+  .container {
+    width: 80%;
+  }
+}
+@media screen and (max-width: 650px) {
+  .container {
+    width: 85%;
+  }
+}
+@media screen and (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+  .hero .container .hero-img {
+    width: 100%;
+  }
+  .hero .container .header {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+  .footer .container .footer2 .input input {
+    width: 65%;
+  }
+}
+@media screen and (max-width: 500px) {
+  .container {
+    width: 95%;
+  }
+  .footer .container .footer2 .input input {
+    width: 60%;
+  }
+}
